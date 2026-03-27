@@ -34,7 +34,7 @@ To run this project, you will need Python 3.8 or higher installed on your system
 
 1. Clone the Repository
 Open your terminal and run the following commands:
-git clone https://github.com/samudrala-manjunadh/HemoLink-AIML
+git clone (https://github.com/SamudralaManjunadh/HemoLink_Project.git)
 cd HemoLink-AIML
 
 2. Install Dependencies
